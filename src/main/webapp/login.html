@@ -246,7 +246,7 @@
         <p class="subtitle">SHUANG FU LIBRARY</p>
         <div class="divider"></div>
 
-        <form id="loginForm" action="/login" method="get">
+        <form id="loginForm" action="login" method="get">
             <div class="field">
                 <label for="username">用户名</label>
                 <input type="text" id="username" name="name" placeholder="请输入用户名">
@@ -297,7 +297,7 @@
             }
 
             try {
-                const url = '/login?name=' + encodeURIComponent(name) +
+                const url = 'login?name=' + encodeURIComponent(name) +
                             '&password=' + encodeURIComponent(password);
                 const response = await fetch(url);
                 const text = await response.text();
