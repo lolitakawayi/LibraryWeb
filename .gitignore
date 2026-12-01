@@ -9,9 +9,13 @@ target/
 .idea/jarRepositories.xml
 .idea/compiler.xml
 .idea/libraries/
+.idea/MarsCodeWorkspaceAppSettings.xml
 *.iws
 *.iml
 *.ipr
+
+### Build output (IDEA) ###
+out/
 
 ### Eclipse ###
 .apt_generated
@@ -34,6 +38,16 @@ build/
 
 ### VS Code ###
 .vscode/
+
+### Logs ###
+*.log
+hs_err_pid*
+replay_pid*
+
+### Windows ###
+Thumbs.db
+Desktop.ini
+ehthumbs.db
 
 ### Mac OS ###
 .DS_Store
