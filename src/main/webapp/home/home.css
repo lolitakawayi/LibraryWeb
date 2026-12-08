@@ -1,0 +1,52 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-family: "PingFang SC", "Microsoft YaHei", "Noto Serif SC", serif;
+    background-image:
+        linear-gradient(rgba(15, 23, 31, 0.62), rgba(15, 23, 31, 0.72)),
+        url('../images/bg.jpg');
+    background-size: cover;
+    background-position: center;
+    background-attachment: fixed;
+    background-color: #1b2836;
+    color: #f5efe0;
+}
+
+.home-container {
+    text-align: center;
+    animation: floatIn 0.8s ease both;
+}
+
+@keyframes floatIn {
+    from {
+        opacity: 0;
+        transform: translateY(30px);
+    }
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.welcome {
+    font-size: 44px;
+    letter-spacing: 6px;
+    font-weight: 700;
+    color: #f7e9c8;
+    text-shadow: 0 2px 12px rgba(0, 0, 0, 0.5);
+}
+
+.hint {
+    margin-top: 18px;
+    font-size: 14px;
+    letter-spacing: 3px;
+    color: #c9b98a;
+}

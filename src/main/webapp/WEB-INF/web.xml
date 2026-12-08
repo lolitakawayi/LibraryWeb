@@ -21,4 +21,24 @@
         <url-pattern>/login</url-pattern>
     </servlet-mapping>
 
+    <servlet>
+        <servlet-name>CaptchaServlet</servlet-name>
+        <servlet-class>org.example.login.CaptchaServlet</servlet-class>
+    </servlet>
+
+    <servlet-mapping>
+        <servlet-name>CaptchaServlet</servlet-name>
+        <url-pattern>/captcha</url-pattern>
+    </servlet-mapping>
+
+    <filter>
+        <filter-name>LibraryFilter</filter-name>
+        <filter-class>org.example.filter.LibraryFilter</filter-class>
+    </filter>
+
+    <filter-mapping>
+        <filter-name>LibraryFilter</filter-name>
+        <url-pattern>/*</url-pattern>
+    </filter-mapping>
+
 </web-app>
